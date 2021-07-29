@@ -1,2 +1,1 @@
-
-![Work-In Database Schema](https://ibb.co/M8WMtQ5)
+![Work-In Database Schema](https://i.ibb.co/jVBgQsZ/Work-In-Database-Schema.png)
